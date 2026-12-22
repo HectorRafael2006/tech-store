@@ -1,0 +1,120 @@
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TECH STORE</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+
+    <!-- ENCABEZADO -->
+    <header>
+      <h1>TECH STORE</h1>
+
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+      <!-- INICIO Y PRODUCTOS -->
+      <section id="inicio">
+        <h2>Bienvenido a TECH STORE</h2>
+
+        <p>La tecnologia que necesitas esta aqui</p>
+
+        <div class="productos">
+
+          <div class="producto">
+            <img
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+              alt="Auriculares"
+            />
+
+            <h3>Auriculares</h3>
+            <p>Precio: Gs. 150.000</p>
+
+            <button onclick="agregarCarrito('Auriculares', 150000)">
+              Agregar al carrito
+            </button>
+          </div>
+
+          <div class="producto">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+              alt="Reloj"
+            />
+
+            <h3>Reloj inteligente</h3>
+            <p>Precio: Gs. 250.000</p>
+
+            <button onclick="agregarCarrito('Reloj inteligente', 250000)">
+              Agregar al carrito
+            </button>
+          </div>
+
+          <div class="producto">
+            <img
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+              alt="Auriculares"
+            />
+
+            <h3>Auriculares Bluetooth</h3>
+            <p>Precio: Gs. 180.000</p>
+
+            <button onclick="agregarCarrito('Auriculares Bluetooth', 180000)">
+              Agregar al carrito
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CARRITO -->
+      <section id="carrito">
+        <h2>🛒 Mi carrito de compras</h2>
+
+        <p>
+          Productos seleccionados:
+          <span id="cantidad">0</span>
+        </p>
+
+        <div id="listaCarrito"></div>
+
+        <div class="carrito-total">
+          Total: Gs. <span id="total">0</span>
+        </div>
+
+        <button id="consultarWhatsApp" class="btn-whatsapp">
+          Consultar por WhatsApp
+        </button>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+
+        <p>
+          ¿Tienes dudas sobre nuestros productos?
+          Agrégalos al carrito y consúltanos por WhatsApp.
+        </p>
+      </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+      <p>© 2026 Rafael Lopez - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
